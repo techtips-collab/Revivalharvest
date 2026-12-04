@@ -1,0 +1,8 @@
+.git
+.wrangler
+.assetsignore
+wrangler.jsonc
+node_modules
+README.md
+README-NEPALI.md
+RHC-Sutaiya.html
