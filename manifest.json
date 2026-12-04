@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "रिभाइभल हार्भेस्ट चर्च, सुतैया",
+  "short_name": "RHC सुतैया",
+  "description": "मण्डली व्यवस्थापन तथा आर्थिक प्रणाली",
+  "lang": "ne",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#43291b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
